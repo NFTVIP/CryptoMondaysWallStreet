@@ -1,8 +1,24 @@
 {
-  "fetched_at": "2026-11-30T06:32:47.283Z",
+  "fetched_at": "2026-11-30T12:20:43.330Z",
   "calendar_id": "cal-bZcVhuPaNYGeSeA",
   "source": "Luma API",
-  "upcoming": [],
+  "upcoming": [
+    {
+      "id": "evt-8Zn137hH4dkTojS",
+      "title": "CMWallStreet + ETH suprises = Holiday Party in NYC Dec 7th RSVP ASAP will reach capacity",
+      "description": "",
+      "image": "https://images.lumacdn.com/uploads/37/604ac626-f76e-4511-acbb-b9329189b47f.png",
+      "date_iso": "2026-12-07T22:30:00.000Z",
+      "date_label": "Dec 7, 2026",
+      "time_label": "5:30 PM EST",
+      "location": "Wall Street, New York, NY",
+      "url": "https://luma.com/CryptoMondaysWallStreetHoliday26",
+      "period": "upcoming",
+      "featured": true,
+      "guest_count": 0,
+      "tags": []
+    }
+  ],
   "past": [
     {
       "id": "evt-pJHThGT11BBYohC",
