@@ -1,8 +1,9 @@
 {
-  "fetched_at": "2026-12-07T18:16:56.832Z",
+  "fetched_at": "2026-12-08T00:32:45.818Z",
   "calendar_id": "cal-bZcVhuPaNYGeSeA",
   "source": "Luma API",
-  "upcoming": [
+  "upcoming": [],
+  "past": [
     {
       "id": "evt-8Zn137hH4dkTojS",
       "title": "CMWallStreet Etherealize World.inc Troutman Pepper Locke NYC Holiday Party Dec 7th",
@@ -13,13 +14,11 @@
       "time_label": "5:30 PM EST",
       "location": "Troutman Pepper Locke, 875 3rd Ave, New York, NY 10022, USA",
       "url": "https://luma.com/CryptoMondaysWallStreetHoliday26",
-      "period": "upcoming",
-      "featured": true,
+      "period": "past",
+      "featured": false,
       "guest_count": 0,
       "tags": []
-    }
-  ],
-  "past": [
+    },
     {
       "id": "evt-pJHThGT11BBYohC",
       "title": "CryptoMondays Wall St, Fort Lauderdale & Miami Chapters take over Industrious in Aventura 🌴 Hosted by Recombinant Diagnostics & World.inc",
